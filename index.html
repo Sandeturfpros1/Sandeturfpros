@@ -462,23 +462,25 @@
             Call or text <strong>512-661-6050</strong> or send your details below—sent directly to <strong>sandeturfprosllc@gmail.com</strong>.
           </p>
 
-          <form action="https://formsubmit.co/sandeturfprosllc@gmail.com" method="POST" class="form-grid">
-            <input type="hidden" name="_subject" value="New Estimate Request - S&amp;E Turf Pros, LLC" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
+                      <form name="free-estimate" method="POST" data-netlify="true">
+              <input type="hidden" name="form-name" value="free-estimate" />
 
-            <div class="form-grid two-col">
-              <div class="form-field">
-                <label for="customer-name">Your Name *</label>
-                <input id="customer-name" name="name" type="text" required autocomplete="name" placeholder="Full name" />
+              <div class="form-grid two-col">
+                <div class="form-field">
+                  <label for="customer-name">Your Name *</label>
+                  <input id="customer-name" name="name" type="text" required autocomplete="name" placeholder="Full name" />
+                </div>
+                <div class="form-field">
+                  <label for="customer-phone">Phone Number *</label>
+                  <input id="customer-phone" name="phone" type="tel" required autocomplete="tel" placeholder="(512) 555-0199" />
+                </div>
               </div>
-              <div class="form-field">
-                <label for="customer-phone">Phone Number *</label>
-                <input id="customer-phone" name="phone" type="tel" required autocomplete="tel" placeholder="(512) 555-0199" />
-              </div>
-            </div>
 
-            <div class="form-field">
+              <div class="form-field">
+                <label for="customer-email">Email Address *</label>
+                <input id="customer-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com (for estimates &amp; receipts)" />
+              </div>
+                        <div class="form-field">
               <label for="property-address">Property Address *</label>
               <input
                 id="property-address"
