@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#188c0d" />
+  <title>About Shawn E. Hufford &amp; Family | Reviews &amp; FAQ | S&amp;E Turf Pros, LLC</title>
+  <meta
+    name="description"
+    content="Meet Shawn E. Hufford and the family behind S&amp;E Turf Pros, LLC in Hutto, TX. Read 5.0-star customer reviews, our 12 service benefits, Double Money-Back Guarantee, and lawn care FAQ."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --turf-green: #22B514;
+      --turf-green-dark: #167e0c;
+      --texas-gold: #F5B82E;
+      --deep-charcoal: #24292E;
+      --crimson-red: #DC2626;
+      --cream-bg: #FAF6EC;
+      --surface: #FFFFFF;
+      --border-soft: #E5E7EB;
+      --text-muted: #4B5563;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--deep-charcoal);
+      background-color: var(--cream-bg);
+      line-height: 1.55;
+      padding-bottom: 76px;
+    }
+    h1, h2, h3, .brand-title, .btn { font-family: 'Montserrat', sans-serif; font-weight: 800; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+
+    header {
+      position: sticky; top: 0; z-index: 40; background: var(--surface);
+      border-bottom: 3px solid var(--turf-green); box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; flex-wrap: wrap; }
+    .brand-lockup { display: flex; align-items: center; gap: 10px; }
+    .logo-img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid var(--texas-gold); background: #fff; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-title { font-size: 1rem; }
+    .brand-sub { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--turf-green-dark); }
+
+    .nav-links {
+      display: flex; align-items: center; gap: 14px; font-size: 0.85rem; font-weight: 700;
+      width: 100%; justify-content: space-between; border-top: 1px solid var(--border-soft); padding-top: 8px;
+    }
+    .nav-links a { padding: 4px 6px; border-radius: 6px; }
+    .nav-links a.active, .nav-links a:hover { color: var(--turf-green-dark); background: #ECFDF5; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+      border-radius: 8px; font-size: 0.9rem; padding: 11px 16px;
+    }
+    .btn-green { background: var(--turf-green-dark); color: #FFFFFF; }
+    .btn-gold { background: var(--texas-gold); color: var(--deep-charcoal); }
+    .header-cta { display: none; }
+
+    .page-banner {
+      background: linear-gradient(160deg, var(--deep-charcoal) 0%, #162318 65%, var(--turf-green-dark) 100%);
+      color: #FFFFFF; padding: 34px 0;
+    }
+    .page-banner h1 { font-size: 1.85rem; margin-bottom: 8px; }
+    .page-banner p { color: #E5E7EB; max-width: 720px; }
+
+    section { padding: 36px 0; }
+    .family-grid {
+      display: grid; grid-template-columns: 1fr; gap: 24px; background: var(--surface);
+      border: 1px solid var(--border-soft); border-radius: 14px; padding: 22px; align-items: center;
+    }
+    .family-photo-img { width: 100%; max-width: 460px; border-radius: 12px; border: 3px solid var(--texas-gold); }
+    .promise-box {
+      background: var(--cream-bg); border-left: 4px solid var(--crimson-red);
+      padding: 14px 16px; border-radius: 8px; margin: 14px 0; font-size: 0.92rem;
+    }
+
+    .reviews-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 16px; }
+    .review-card {
+      background: #F0FDF4; border: 1px solid #BBF7D0; border-radius: 10px; padding: 16px; font-size: 0.92rem;
+    }
+
+    .benefits-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 16px; }
+    .benefit-item {
+      background: var(--surface); border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--turf-green-dark); border-radius: 8px; padding: 12px 14px; font-weight: 600;
+    }
+
+    .faq-list { display: grid; gap: 10px; margin-top: 16px; }
+    details { background: var(--surface); border: 1px solid var(--border-soft); border-radius: 10px; padding: 14px 16px; }
+    summary { font-weight: 700; cursor: pointer; font-size: 0.95rem; }
+    details p { margin-top: 8px; font-size: 0.9rem; color: var(--text-muted); }
+
+    footer { background: var(--deep-charcoal); color: #E5E7EB; padding: 28px 0; font-size: 0.88rem; }
+    .footer-wrap { display: flex; flex-direction: column; gap: 14px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 600; color: var(--texas-gold); }
+
+    .mobile-sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 45; background: var(--deep-charcoal);
+      border-top: 2px solid var(--texas-gold); padding: 8px 12px;
+      display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 8px;
+    }
+    .mobile-sticky-bar a {
+      min-height: 44px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center;
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 0.78rem;
+    }
+    .sticky-call { background: var(--texas-gold); color: var(--deep-charcoal); }
+    .sticky-text { background: #374151; color: #FFFFFF; }
+    .sticky-quote { background: var(--turf-green-dark); color: #FFFFFF; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .mobile-sticky-bar { display: none; }
+      .header-cta { display: inline-flex; }
+      .nav-wrap { flex-wrap: nowrap; }
+      .nav-links { width: auto; border-top: none; padding-top: 0; gap: 18px; font-size: 0.9rem; }
+      .family-grid { grid-template-columns: 0.9fr 1.1fr; padding: 28px; }
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .benefits-grid { grid-template-columns: repeat(3, 1fr); }
+      .footer-wrap { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-lockup">
+        <img
+          src="./logo.jpg"
+          onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='./logo.webp';}else{this.style.display='none';}"
+          alt="S&amp;E Turf Pros, LLC logo"
+          class="logo-img"
+        />
+        <div class="brand-text">
+          <span class="brand-title">S&amp;E TURF PROS, LLC</span>
+          <span class="brand-sub">Hutto • Round Rock • Pflugerville</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="service-areas.html">Service Areas</a>
+        <a href="about.html" class="active">About &amp; Reviews</a>
+      </nav>
+
+      <a href="tel:+15126616050" class="btn btn-green header-cta">Call/Text 512-661-6050</a>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Get to Know Our Family, Guarantee &amp; Customer Reviews</h1>
+      <p>Why 50+ neighbors across Hutto, Round Rock, and Pflugerville trust S&amp;E Turf Pros, LLC with their homes.</p>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="family-grid">
+          <div style="text-align: center;">
+            <img
+              src="./family-portrait.jpg"
+              alt="Shawn E. Hufford and family — S&amp;E Turf Pros, LLC"
+              class="family-photo-img"
+            />
+            <p style="margin-top: 8px; font-weight: 700; font-size: 0.85rem;">Shawn E. Hufford &amp; Family • Hutto, TX</p>
+          </div>
+          <div>
+            <h2>Personal Touch Over Big-Box Lawn Companies</h2>
+            <p style="margin-top: 8px; color: var(--text-muted);">
+              Founded in 2021, S&amp;E Turf Pros, LLC is a licensed and insured local family business based in Hutto, TX. When you hire us, you deal directly with owner Shawn E. Hufford—not an out-of-state call center or rotating subcontractors.
+            </p>
+            <div class="promise-box">
+              <strong>Double Money-Back Guarantee:</strong> &ldquo;If you are not completely happy with our work we will redo it FOR FREE. If you are still not completely satisfied I will pay a competitor of your choosing to fix the issue… out of my own pocket.&rdquo; — <strong>Shawn E. Hufford</strong>
+            </div>
+            <a href="index.html#estimate-form" class="btn btn-green">Request Your Free Estimate</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <h2>5.0 ★ Google Customer Reviews</h2>
+        <div class="reviews-grid">
+          <div class="review-card">
+            &ldquo;Shawn does a fantastic job! Estimates were provided for all services and options, he was quick to respond and get us added to his schedule within just a few days of contact. He even left my yard &amp; porch much cleaner than it was when he began!&rdquo;<br /><strong>— Gabrielle V. (5.0 ★)</strong>
+          </div>
+          <div class="review-card">
+            &ldquo;Shawn has gone above and beyond in keeping our lawn and plant beds looking great! We have used big companies in the past but they lack the personal touch.&rdquo;<br /><strong>— Jon P. (5.0 ★)</strong>
+          </div>
+          <div class="review-card">
+            &ldquo;He is always on time, very professional, and my lawn looks pristine every single time they leave. They even go the extra mile to clear all the dry up leaves.&rdquo;<br /><strong>— Jessica M. (5.0 ★)</strong>
+          </div>
+          <div class="review-card">
+            &ldquo;Shawn and his crew did an amazing job! I would highly recommend for lawn care to anyone. Fairly priced and professional work.&rdquo;<br /><strong>— Josh R. (5.0 ★)</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <h2>Your 12 Benefits With S&amp;E Turf Pros, LLC</h2>
+        <div class="benefits-grid">
+          <div class="benefit-item">1. No Contracts… Ever.</div>
+          <div class="benefit-item">2. Pay As You Go &amp; Cancel Anytime</div>
+          <div class="benefit-item">3. Competitive Prices</div>
+          <div class="benefit-item">4. Double Money Back Guarantee</div>
+          <div class="benefit-item">5. Professional Appearance</div>
+          <div class="benefit-item">6. Excellent Communication</div>
+          <div class="benefit-item">7. Friendly, Well-Trained Employees</div>
+          <div class="benefit-item">8. Professional Equipment</div>
+          <div class="benefit-item">9. We Lock Gates</div>
+          <div class="benefit-item">10. Guaranteed Insurance Policy</div>
+          <div class="benefit-item">11. Quality Ensured</div>
+          <div class="benefit-item">12. Consistent Service Schedule</div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Do you require long-term lawn care contracts?</summary>
+            <p>No contracts—ever. You pay as you go and can pause or cancel anytime.</p>
+          </details>
+          <details>
+            <summary>What services do you offer besides weekly or biweekly mowing?</summary>
+            <p>We provide winter lawn maintenance, shrub &amp; small tree trimming, seasonal leaf &amp; acorn cleanup, gutter cleaning, flower bed &amp; plant bed cleanup, mulching, sod installation, and property cleanups.</p>
+          </details>
+          <details>
+            <summary>Which cities and neighborhoods do you serve?</summary>
+            <p>We serve Hutto (78634), Round Rock, Pflugerville, and North Austin—including Creek Bend, Star Ranch, Emory Farms, Teravista, Lake Forest, Forest Creek, Paloma Lake, Beh

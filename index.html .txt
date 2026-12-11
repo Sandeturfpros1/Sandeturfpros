@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#188c0d" />
+  <title>S&amp;E Turf Pros, LLC | Lawn Care &amp; Property Maintenance in Hutto, Round Rock &amp; Pflugerville, TX</title>
+  <meta
+    name="description"
+    content="Family-owned lawn care, mowing, edging, shrub &amp; tree trimming, leaf &amp; acorn cleanup, gutter cleaning, mulching, sod installation, and property maintenance by S&amp;E Turf Pros, LLC in Hutto (78634), Round Rock &amp; Pflugerville, TX. No contracts, pay as you go, Double Money-Back Guarantee. Call or text 512-661-6050."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "#organization",
+      "name": "S&E Turf Pros, LLC",
+      "telephone": "+1-512-661-6050",
+      "email": "sandeturfprosllc@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Shawn E. Hufford"
+      },
+      "foundingDate": "2021",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "11"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Hutto", "addressRegion": "TX" },
+        { "@type": "City", "name": "Round Rock", "addressRegion": "TX" },
+        { "@type": "City", "name": "Pflugerville", "addressRegion": "TX" },
+        { "@type": "City", "name": "Austin", "addressRegion": "TX" }
+      ],
+      "priceRange": "$$"
+    }
+  </script>
+  <style>
+    :root {
+      --turf-green: #22B514;
+      --turf-green-dark: #167e0c;
+      --texas-gold: #F5B82E;
+      --deep-charcoal: #24292E;
+      --royal-blue: #1D4ED8;
+      --crimson-red: #DC2626;
+      --cream-bg: #FAF6EC;
+      --surface: #FFFFFF;
+      --border-soft: #E5E7EB;
+      --text-muted: #4B5563;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    div[id="estimate-form"] { scroll-margin-top: 84px; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--deep-charcoal);
+      background-color: var(--cream-bg);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 76px;
+    }
+
+    h1, h2, h3, .brand-title, .btn {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-weight: 800;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Header & Multi-Page Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--surface);
+      border-bottom: 3px solid var(--turf-green);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .logo-img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--texas-gold);
+      flex-shrink: 0;
+      background: #fff;
+    }
+
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-title { font-size: 1rem; color: var(--deep-charcoal); letter-spacing: -0.01em; }
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--turf-green-dark);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      width: 100%;
+      justify-content: space-between;
+      border-top: 1px solid var(--border-soft);
+      padding-top: 8px;
+    }
+
+    .nav-links a {
+      padding: 4px 6px;
+      border-radius: 6px;
+      color: var(--deep-charcoal);
+    }
+
+    .nav-links a.active,
+    .nav-links a:hover {
+      color: var(--turf-green-dark);
+      background: #ECFDF5;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      padding: 11px 16px;
+      transition: transform 0.12s ease, background-color 0.15s ease;
+      text-align: center;
+    }
+
+    .btn:active { transform: scale(0.99); }
+    .btn-green { background: var(--turf-green-dark); color: #FFFFFF; }
+    .btn-green:hover { background: #116409; }
+    .btn-gold { background: var(--texas-gold); color: var(--deep-charcoal); }
+    .btn-outline { background: var(--surface); color: var(--deep-charcoal); border: 2px solid var(--turf-green-dark); }
+    .header-cta { display: none; }
+
+    /* Flyer Ribbon */
+    .flyer-ribbon {
+      background: var(--texas-gold);
+      color: var(--deep-charcoal);
+      padding: 8px 14px;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      border-bottom: 2px solid var(--crimson-red);
+    }
+
+    /* Clean Hero (No clashing portrait overlay) */
+    .hero {
+      background: linear-gradient(160deg, var(--deep-charcoal) 0%, #162318 65%, var(--turf-green-dark) 100%);
+      color: #FFFFFF;
+      padding: 26px 0 38px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .estimate-card {
+      background: var(--cream-bg);
+      color: var(--deep-charcoal);
+      border-radius: 14px;
+      padding: 20px;
+      border-top: 6px solid var(--turf-green);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    .estimate-badge {
+      display: inline-block;
+      background: var(--crimson-red);
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .estimate-card h2 { font-size: 1.35rem; color: var(--deep-charcoal); margin-bottom: 4px; }
+    .estimate-sub { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px; }
+
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .form-field label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--deep-charcoal);
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 1rem;
+      background: #FFFFFF;
+      color: var(--deep-charcoal);
+    }
+
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      outline: none;
+      border-color: var(--turf-green-dark);
+    }
+
+    .submit-btn { width: 100%; margin-top: 6px; padding: 13px 18px; font-size: 0.98rem; }
+    .form-note { margin-top: 10px; font-size: 0.78rem; color: var(--text-muted); text-align: center; font-weight: 600; }
+
+    .hero-copy h1 { font-size: 1.85rem; line-height: 1.18; margin-bottom: 12px; color: #FFFFFF; }
+    .hero-copy h1 span.gold { color: var(--texas-gold); }
+    .hero-copy h1 span.green { color: #6EE75B; }
+    .hero-lead { font-size: 0.98rem; color: #E5E7EB; margin-bottom: 16px; }
+
+    .hero-checks {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+    }
+
+    .hero-checks li::before { content: "✓ "; color: var(--texas-gold); font-weight: 800; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* Trust Strip */
+    .trust-strip { background: var(--surface); border-bottom: 1px solid var(--border-soft); padding: 14px 0; }
+    .trust-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.84rem; font-weight: 700; }
+    .trust-pill {
+      background: var(--cream-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .trust-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--turf-green-dark); flex-shrink: 0; }
+
+    section { padding: 40px 0; }
+    .section-header { margin-bottom: 22px; }
+    .section-kicker {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--turf-green-dark);
+      margin-bottom: 4px;
+    }
+    .section-header h2 { font-size: 1.55rem; color: var(--deep-charcoal); }
+    .section-header p { color: var(--text-muted); margin-top: 6px; font-size: 0.95rem; }
+
+    /* Services Overview */
+    .services-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-top: 4px solid var(--turf-green-dark);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .service-card h3 { font-size: 1.02rem; margin-bottom: 6px; }
+    .service-card p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Dedicated Get to Know Our Family Section */
+    .family-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-top: 5px solid var(--texas-gold);
+      border-radius: 14px;
+      padding: 22px;
+      align-items: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .family-photo-box { text-align: center; }
+    .family-photo-img {
+      width: 100%;
+      max-width: 460px;
+      border-radius: 12px;
+      border: 3px solid var(--texas-gold);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+    .family-caption { margin-top: 10px; font-size: 0.85rem; font-weight: 700; color: var(--deep-charcoal); }
+
+    .promise-box {
+      background: var(--cream-bg);
+      border-left: 4px solid var(--crimson-red);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+      font-size: 0.92rem;
+    }
+
+    .review-box {
+      background: #F0FDF4;
+      border: 1px solid #BBF7D0;
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    /* Footer & Sticky Bar */
+    footer { background: var(--deep-charcoal); color: #E5E7EB; padding: 28px 0; font-size: 0.88rem; }
+    .footer-wrap { display: flex; flex-direction: column; gap: 14px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 600; color: var(--texas-gold); }
+
+    .mobile-sticky-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 45;
+      background: var(--deep-charcoal);
+      border-top: 2px solid var(--texas-gold);
+      padding: 8px 12px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1.2fr;
+      gap: 8px;
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.25);
+    }
+    .mobile-sticky-bar a {
+      min-height: 44px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 6px 8px;
+    }
+    .sticky-call { background: var(--texas-gold); color: var(--deep-charcoal); }
+    .sticky-text { background: #374151; color: #FFFFFF; }
+    .sticky-quote { background: var(--turf-green-dark); color: #FFFFFF; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .mobile-sticky-bar { display: none; }
+      .header-cta { display: inline-flex; }
+      .nav-wrap { flex-wrap: nowrap; }
+      .nav-links {
+        width: auto;
+        border-top: none;
+        padding-top: 0;
+        gap: 18px;
+        font-size: 0.9rem;
+      }
+      .hero { padding: 36px 0 48px; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 32px; }
+      .hero-copy h1 { font-size: 2.35rem; }
+      .form-grid.two-col { grid-template-columns: 1fr 1fr; }
+      .trust-grid { grid-template-columns: repeat(4, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .family-grid { grid-template-columns: 0.9fr 1.1fr; padding: 28px; }
+      .footer-wrap { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+
+    @media (min-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-lockup">
+        <img
+          src="./logo.jpg"
+          onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='./logo.webp';}else{this.style.display='none';}"
+          alt="S&amp;E Turf Pros, LLC logo"
+          class="logo-img"
+        />
+        <div class="brand-text">
+          <span class="brand-title">S&amp;E TURF PROS, LLC</span>
+          <span class="brand-sub">Hutto • Round Rock • Pflugerville</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="services.html">Services</a>
+        <a href="service-areas.html">Service Areas</a>
+        <a href="about.html">About &amp; Reviews</a>
+      </nav>
+
+      <a href="tel:+15126616050" class="btn btn-green header-cta">Call/Text 512-661-6050</a>
+    </div>
+  </header>
+
+  <div class="flyer-ribbon">
+    THE BEST LAWN SERVICE EVER OR IT&apos;S FREE • NO CONTRACTS… EVER • PAY AS YOU GO &amp; CANCEL ANYTIME
+  </div>
+
+  <main>
+    <!-- Clean Hero Section (No portrait overlay behind form) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="estimate-card" id="estimate-form">
+          <span class="estimate-badge">Step 1 &amp; Step 2 • Fast Free Estimate</span>
+          <h2>Get Your Free Estimate</h2>
+          <p class="estimate-sub">
+            Call or text <strong>512-661-6050</strong> or send your details below—sent directly to <strong>sandeturfprosllc@gmail.com</strong>.
+          </p>
+
+          <form action="https://formsubmit.co/sandeturfprosllc@gmail.com" method="POST" class="form-grid">
+            <input type="hidden" name="_subject" value="New Estimate Request - S&amp;E Turf Pros, LLC" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+
+            <div class="form-grid two-col">
+              <div class="form-field">
+                <label for="customer-name">Your Name *</label>
+                <input id="customer-name" name="name" type="text" required autocomplete="name" placeholder="Full name" />
+              </div>
+              <div class="form-field">
+                <label for="customer-phone">Phone Number *</label>
+                <input id="customer-phone" name="phone" type="tel" required autocomplete="tel" placeholder="(512) 555-0199" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="property-address">Property Address *</label>
+              <input
+                id="property-address"
+                name="address"
+                type="text"
+                required
+                autocomplete="street-address"
+                placeholder="Street address &amp; city (Hutto, Round Rock, Pflugerville)"
+              />
+            </div>
+
+            <div class="form-grid two-col">
+              <div class="form-field">
+                <label for="neighborhood-select">HOA / Subdivision</label>
+                <input
+                  id="neighborhood-select"
+                  name="neighborhood"
+                  type="text"
+                  list="tx-neighborhoods"
+                  placeholder="e.g., Teravista, Creek Bend"
+                />
+                <datalist id="tx-neighborhoods">
+                  <option value="Teravista (Round Rock)"></option>
+                  <option value="Lake Forest (Round Rock)"></option>
+                  <option value="Forest Creek (Round Rock)"></option>
+                  <option value="Paloma Lake (Round Rock)"></option>
+                  <option value="Behrens Ranch (Round Rock)"></option>
+                  <option value="Star Ranch (Hutto)"></option>
+                  <option value="Creek Bend (Hutto)"></option>
+                  <option value="Emory Farms (Hutto)"></option>
+                  <option value="Park Lane Trail (Pflugerville)"></option>
+                  <option value="Falcon Pointe (Pflugerville)"></option>
+                  <option value="Blackhawk (Pflugerville)"></option>
+                </datalist>
+              </div>
+
+              <div class="form-field">
+                <label for="service-needed">Service Needed</label>
+                <select id="service-needed" name="service">
+                  <option value="Lawn Mowing &amp; Maintenance">Lawn Mowing &amp; Maintenance</option>
+                  <option value="Winter Lawn Maintenance">Winter Lawn Maintenance</option>
+                  <option value="Seasonal Leaf &amp; Acorn Cleanup">Seasonal Leaf &amp; Acorn Cleanup</option>
+                  <option value="Shrub &amp; Small Tree Trimming">Shrub &amp; Small Tree Trimming</option>
+                  <option value="Gutter Cleaning">Gutter Cleaning</option>
+                  <option value="Flower Bed Maintenance &amp; Plant Bed Cleanup">Flower Bed &amp; Plant Bed Cleanup</option>
+                  <option value="Mulching">Mulching</option>
+                  <option value="Sod Installation">Sod Installation</option>
+                  <option value="Yard Work &amp; Cleanup">Yard Work &amp; Cleanup</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="notes">Notes (Gate Code, Pets, Yard Details)</label>
+              <textarea id="notes" name="notes" rows="2" placeholder="Optional: locked gates, pets, or specific services"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-green submit-btn">Send My Free Estimate Request</button>
+          </form>
+
+          <p class="form-note">No risk. No hassle. No pain. • Text <strong>512-661-6050</strong></p>
+        </div>
+
+        <div class="hero-copy">
+          <h1>
+            <span class="gold">THE BEST LAWN SERVICE EVER</span><br />
+            <span class="green">OR IT&apos;S FREE.</span>
+          </h1>
+          <p class="hero-lead">
+            Reliable residential lawn care, mowing, edging, shrub &amp; small tree trimming, seasonal leaf &amp; acorn cleanup, and gutter cleaning across <strong>Hutto</strong>, <strong>Round Rock</strong>, and <strong>Pflugerville</strong>.
+          </p>
+          <ul class="hero-checks">
+            <li><strong>No Contracts… Ever.</strong> Pay as you go &amp; cancel anytime</li>
+            <li><strong>Double Money-Back Guarantee</strong> &amp; we always lock your gates</li>
+            <li><strong>5.0 ★ Rated, Licensed &amp; Insured</strong> local family business</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="tel:+15126616050" class="btn btn-gold">Call 512-661-6050</a>
+            <a href="services.html" class="btn btn-green">Explore All Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip" aria-label="Service Standards">
+      <div class="container trust-grid">
+        <div class="trust-pill"><span class="trust-dot"></span>Licensed &amp; Insured LLC</div>
+        <div class="trust-pill"><span class="trust-dot"></span>No Contracts • Pay As You Go</div>
+        <div class="trust-pill"><span class="trust-dot"></span>Double Money-Back Guarantee</div>
+        <div class="trust-pill"><span class="trust-dot"></span>Hutto • Round Rock • Pflugerville</div>
+      </div>
+    </div>
+
+    <!-- All Google Business Profile Services Overview -->
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Full-Service Central Texas Property Maintenance</div>
+          <h2>Services Listed on Our Google Business Profile</h2>
+          <p>Year-round care for residential lawns, beds, trees, and HOA properties.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Lawn Mowing &amp; Maintenance</h3>
+            <p>Weekly, biweekly, and winter monthly mowing, crisp sidewalk &amp; curb edging, string trimming, and full blow-off.</p>
+          </div>
+          <div class="service-card">
+            <h3>Shrub &amp; Small Tree Trimming</h3>
+            <p>Clean shrub shaping, ornamental pruning, and low-limb clearance done safely for Central Texas yards.</p>
+          </div>
+          <div class="service-card">
+            <h3>Seasonal Leaf &amp; Acorn Cleanup</h3>
+            <p>Thorough removal of fallen leaves, acorns, and winter debris from turf, plant beds, porches, and walkways.</p>
+          </div>
+          <div class="service-card">
+            <h3>Gutter Cleaning</h3>
+            <p>Clearing leaves, acorns, and roof debris from gutters and downspouts so rainwater drains properly.</p>
+          </div>
+          <div class="service-card">
+            <h3>Flower Bed &amp; Plant Bed Cleanup</h3>
+            <p>Hand-weeding, bed edge redefinition, overgrown bed restoration, and tidy seasonal plant care.</p>
+          </div>
+          <div class="service-card">
+            <h3>Mulching, Sod &amp; Yard Work</h3>
+            <p>Fresh mulch installation, St. Augustine &amp; Bermuda sod installation, and general yard cleanups.</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 20px; text-align: center;">
+          <a href="services.html" class="btn btn-green">View Detailed Service Breakdown &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated "Get to Know Our Family" Section -->
+    <section id="meet-the-family">
+      <div class="container">
+        <div class="family-grid">
+          <div class="family-photo-box">
+            <img
+              src="./family-portrait.jpg"
+              alt="Shawn E. Hufford and family — S&amp;E Turf Pros, LLC"
+              class="family-photo-img"
+            />
+            <p class="family-caption">Shawn E. Hufford &amp; Family • Hutto, TX • Founded 2021</p>
+          </div>
+
+          <div>
+            <div class="section-kicker">Get to Know the Family Behind S&amp;E Turf Pros</div>
+            <h2>Local, Family-Owned &amp; Operated Since 2021</h2>
+            <p style="font-size: 0.94rem; color: var(--text-muted); margin-top: 8px;">
+              Hi, I&apos;m <strong>Shawn E. Hufford</strong>, owner and operator of S&amp;E Turf Pros, LLC. Our family lives right here in Hutto, and we built this company on showing up on time, communicating clearly, locking your gates, and treating every neighbor&apos;s yard like our own.
+            </p>
+
+            <div class="promise-box">
+              <strong>My Double Money-Back Promise:</strong> &ldquo;We are a family business and take pride in our work. If you are not completely happy with our work we will redo it FOR FREE. If you are still not completely satisfied I will pay a competitor of your choosing to fix the issue… out of my own pocket.&rdquo;
+              <br /><strong>— Shawn E. Hufford, Business Owner</strong>
+            </div>
+
+            <div class="review-box">
+              <strong>5.0 ★ Google Rating:</strong> &ldquo;Shawn does a fantastic job! Estimates were provided for all services and options, he was quick to respond and get us added to his schedule within just a few days of contact.&rdquo; — <strong>Gabrielle V.</strong>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="about.html" class="btn btn-outline">Read More Reviews &amp; 12 Benefits</a>
+              <a href="service-areas.html" class="btn btn-gold">Check Your Neighborhood</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div class="brand-lockup">
+        <img
+          src="./logo.jpg"
+          onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='./logo.webp';}else{this.style.display='none';}"
+          alt="S&amp;E Turf Pros, LLC logo"
+          class="logo-img"
+        />
+        <div>
+          <strong style="color: #FFFFFF;">S&amp;E Turf Pros, LLC</strong><br />
+          Hutto • Round Rock • Pflugerville, TX • <a href="tel:+15126616050" style="color: var(--texas-gold);">512-661-6050</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="service-areas.html">Service Areas</a>
+        <a href="about.html">About &amp; FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" aria-label="Quick Mobile Actions">
+    <a href="tel:+15126616050" class="sticky-call">Call Now</a>
+    <a href="sms:+15126616050" class="sticky-text">Text Quote</a>
+    <a href="#estimate-form" class="sticky-quote">Free Estimate</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#188c0d" />
+  <title>Lawn Care, Tree Trimming, Leaf Cleanup &amp; Gutter Cleaning Services | S&amp;E Turf Pros, LLC</title>
+  <meta
+    name="description"
+    content="Complete lawn maintenance, winter lawn care, shrub &amp; small tree trimming, seasonal leaf &amp; acorn cleanup, gutter cleaning, flower bed cleanup, mulching, and sod installation in Hutto, Round Rock &amp; Pflugerville, TX."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --turf-green: #22B514;
+      --turf-green-dark: #167e0c;
+      --texas-gold: #F5B82E;
+      --deep-charcoal: #24292E;
+      --crimson-red: #DC2626;
+      --cream-bg: #FAF6EC;
+      --surface: #FFFFFF;
+      --border-soft: #E5E7EB;
+      --text-muted: #4B5563;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--deep-charcoal);
+      background-color: var(--cream-bg);
+      line-height: 1.55;
+      padding-bottom: 76px;
+    }
+    h1, h2, h3, .brand-title, .btn { font-family: 'Montserrat', sans-serif; font-weight: 800; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+
+    header {
+      position: sticky; top: 0; z-index: 40; background: var(--surface);
+      border-bottom: 3px solid var(--turf-green); box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; flex-wrap: wrap; }
+    .brand-lockup { display: flex; align-items: center; gap: 10px; }
+    .logo-img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid var(--texas-gold); background: #fff; }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-title { font-size: 1rem; }
+    .brand-sub { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--turf-green-dark); }
+
+    .nav-links {
+      display: flex; align-items: center; gap: 14px; font-size: 0.85rem; font-weight: 700;
+      width: 100%; justify-content: space-between; border-top: 1px solid var(--border-soft); padding-top: 8px;
+    }
+    .nav-links a { padding: 4px 6px; border-radius: 6px; }
+    .nav-links a.active, .nav-links a:hover { color: var(--turf-green-dark); background: #ECFDF5; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
+      border-radius: 8px; font-size: 0.9rem; padding: 11px 16px;
+    }
+    .btn-green { background: var(--turf-green-dark); color: #FFFFFF; }
+    .btn-gold { background: var(--texas-gold); color: var(--deep-charcoal); }
+    .header-cta { display: none; }
+
+    .page-banner {
+      background: linear-gradient(160deg, var(--deep-charcoal) 0%, #162318 65%, var(--turf-green-dark) 100%);
+      color: #FFFFFF; padding: 34px 0;
+    }
+    .page-banner h1 { font-size: 1.85rem; margin-bottom: 8px; }
+    .page-banner p { color: #E5E7EB; max-width: 720px; }
+
+    section { padding: 36px 0; }
+    .service-detail-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .detail-card {
+      background: var(--surface); border: 1px solid var(--border-soft);
+      border-left: 5px solid var(--turf-green-dark); border-radius: 12px; padding: 20px;
+    }
+    .detail-card h2 { font-size: 1.2rem; margin-bottom: 8px; color: var(--deep-charcoal); }
+    .detail-card p { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 12px; }
+    .detail-card ul { padding-left: 18px; font-size: 0.9rem; color: var(--deep-charcoal); display: grid; gap: 4px; }
+
+    .cta-box {
+      background: var(--deep-charcoal); color: #FFFFFF; border-radius: 14px;
+      padding: 24px; text-align: center; margin-top: 24px; border-top: 5px solid var(--texas-gold);
+    }
+    .cta-box h2 { color: var(--texas-gold); margin-bottom: 8px; }
+    .cta-box p { color: #E5E7EB; margin-bottom: 16px; }
+
+    footer { background: var(--deep-charcoal); color: #E5E7EB; padding: 28px 0; font-size: 0.88rem; }
+    .footer-wrap { display: flex; flex-direction: column; gap: 14px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 600; color: var(--texas-gold); }
+
+    .mobile-sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 45; background: var(--deep-charcoal);
+      border-top: 2px solid var(--texas-gold); padding: 8px 12px;
+      display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 8px;
+    }
+    .mobile-sticky-bar a {
+      min-height: 44px; border-radius: 8px; display: inline-flex; align-items: center; justify-
