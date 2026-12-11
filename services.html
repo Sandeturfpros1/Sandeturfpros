@@ -1,19 +1,18 @@
 <!DOCTYPE html>
-
 <html lang="en-US">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#188c0d" />
-  <title>Lawn Care, Tree Trimming, Leaf Cleanup &amp; Gutter Cleaning Services | S&amp;E Turf Pros, LLC</title>
+  <meta name="theme-color" content="#188c0e" />
+  <title>Lawn Care, Tree Trimming, Leaf Cleanup &amp; Gutter Services | S&amp;E Turf Pros</title>
   <meta
     name="description"
-    content="Complete lawn maintenance, winter lawn care, shrub &amp; small tree trimming, seasonal leaf &amp; acorn cleanup, gutter cleaning, flower bed cleanup, mulching, and sod installation in Hutto, Round Rock &amp; Pflugerville, TX."
+    content="Complete lawn maintenance, winter tree and shrub trimming, leaf removal, gutter cleaning, and mulching in Hutto, Round Rock, Pflugerville, and North Austin, TX."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <style>
@@ -36,68 +35,192 @@
       line-height: 1.55;
       padding-bottom: 76px;
     }
-    h1, h2, h3, .brand-title, .btn { font-family: 'Montserrat', sans-serif; font-weight: 800; }
+    h1, h2, h3, .brand-title, .btn { font-weight: 700; }
     a { color: inherit; text-decoration: none; }
-    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .container { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 18px; }
 
     header {
-      position: sticky; top: 0; z-index: 40; background: var(--surface);
-      border-bottom: 3px solid var(--turf-green); box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      position: sticky; top: 0; z-index: 50;
+      background: var(--surface);
+      border-bottom: 3px solid var(--turf-green);
     }
-    .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; flex-wrap: wrap; }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 10px 0; }
     .brand-lockup { display: flex; align-items: center; gap: 10px; }
-    .logo-img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid var(--texas-gold); background: #fff; }
-    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-    .brand-title { font-size: 1rem; }
-    .brand-sub { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--turf-green-dark); }
+    .logo-img { width: 50px; height: 50px; border-radius: 10px; object-fit: cover; }
+    .brand-text { display: flex; flex-direction: column; }
+    .brand-title { font-size: 1rem; color: var(--deep-charcoal); }
+    .brand-sub { font-size: 0.72rem; color: var(--text-muted); }
 
     .nav-links {
-      display: flex; align-items: center; gap: 14px; font-size: 0.85rem; font-weight: 700;
-      width: 100%; justify-content: space-between; border-top: 1px solid var(--border-soft); padding-top: 8px;
+      display: flex; align-items: center; gap: 6px;
+      width: 100%; justify-content: space-between;
+      font-size: 0.86rem; font-weight: 600;
     }
     .nav-links a { padding: 4px 6px; border-radius: 6px; }
-    .nav-links a.active, .nav-links a:hover { color: var(--turf-green-dark); background: #ECFDF5; }
+    .nav-links a.active, .nav-links a:hover { color: var(--turf-green-dark); background: #eefbe9; }
 
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; min-height: 44px;
-      border-radius: 8px; font-size: 0.9rem; padding: 11px 16px;
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 18px; border-radius: 8px; font-size: 0.95rem;
     }
-    .btn-green { background: var(--turf-green-dark); color: #FFFFFF; }
+    .btn-green { background: var(--turf-green); color: #FFFFFF; }
     .btn-gold { background: var(--texas-gold); color: var(--deep-charcoal); }
     .header-cta { display: none; }
 
     .page-banner {
-      background: linear-gradient(160deg, var(--deep-charcoal) 0%, #162318 65%, var(--turf-green-dark) 100%);
+      background: linear-gradient(160deg, var(--deep-charcoal) 0%, #1b3a17 100%);
       color: #FFFFFF; padding: 34px 0;
     }
-    .page-banner h1 { font-size: 1.85rem; margin-bottom: 8px; }
-    .page-banner p { color: #E5E7EB; max-width: 720px; }
+    .page-banner h1 { font-size: 1.85rem; line-height: 1.2; margin-bottom: 10px; }
+    .page-banner p { color: #E5E7EB; max-width: 660px; }
 
     section { padding: 36px 0; }
-    .service-detail-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .service-detail-grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
     .detail-card {
       background: var(--surface); border: 1px solid var(--border-soft);
-      border-left: 5px solid var(--turf-green-dark); border-radius: 12px; padding: 20px;
+      border-radius: 12px; padding: 20px;
+      border-left: 5px solid var(--turf-green);
     }
     .detail-card h2 { font-size: 1.2rem; margin-bottom: 8px; color: var(--deep-charcoal); }
-    .detail-card p { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 12px; }
-    .detail-card ul { padding-left: 18px; font-size: 0.9rem; color: var(--deep-charcoal); display: grid; gap: 4px; }
+    .detail-card p { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 10px; }
+    .detail-card ul { padding-left: 18px; font-size: 0.92rem; color: var(--deep-charcoal); }
+    .detail-card li { margin-bottom: 6px; }
 
     .cta-box {
-      background: var(--deep-charcoal); color: #FFFFFF; border-radius: 14px;
-      padding: 24px; text-align: center; margin-top: 24px; border-top: 5px solid var(--texas-gold);
+      background: var(--deep-charcoal); color: #FFFFFF;
+      border-radius: 14px; padding: 24px; text-align: center;
     }
-    .cta-box h2 { color: var(--texas-gold); margin-bottom: 8px; }
-    .cta-box p { color: #E5E7EB; margin-bottom: 16px; }
+    .cta-box h2 { color: var(--texas-gold); margin-bottom: 8px; font-size: 1.35rem; }
+    .cta-box p { color: #E5E7EB; margin-bottom: 16px; max-width: 580px; margin-inline: auto; }
 
     footer { background: var(--deep-charcoal); color: #E5E7EB; padding: 28px 0; font-size: 0.88rem; }
-    .footer-wrap { display: flex; flex-direction: column; gap: 14px; }
+    .footer-wrap { display: flex; flex-direction: column; gap: 12px; }
     .footer-links { display: flex; flex-wrap: wrap; gap: 14px; font-weight: 600; color: var(--texas-gold); }
 
     .mobile-sticky-bar {
-      position: fixed; bottom: 0; left: 0; right: 0; z-index: 45; background: var(--deep-charcoal);
-      border-top: 2px solid var(--texas-gold); padding: 8px 12px;
-      display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 8px;
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 60;
+      background: var(--deep-charcoal); padding: 10px 14px;
+      border-top: 2px solid var(--texas-gold);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
     }
     .mobile-sticky-bar a {
-      min-height: 44px; border-radius: 8px; display: inline-flex; align-items: center; justify-
+      min-height: 44px; border-radius: 8px; font-weight: 700; font-size: 0.92rem;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .sticky-call { background: #FFFFFF; color: var(--deep-charcoal); }
+        .sticky-quote { background: var(--turf-green); color: #FFFFFF; }
+
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+      .nav-links { width: auto; gap: 16px; }
+      .header-cta { display: inline-flex; }
+      .service-detail-grid { grid-template-columns: 1fr 1fr; }
+      .mobile-sticky-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand-lockup">
+        <img src="logo.jpg" alt="S&amp;E Turf Pros Logo" class="logo-img" />
+        <div class="brand-text">
+          <span class="brand-title">S&amp;E Turf Pros, LLC</span>
+          <span class="brand-sub">Licensed &amp; Insured • Hutto &amp; Round Rock, TX</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="about.html">About</a>
+        <a href="service-areas.html">Service Areas</a>
+      </nav>
+      <a href="index.html#quote" class="btn btn-green header-cta">Free Estimate</a>
+    </div>
+  </header>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Complete Lawn Care &amp; Property Maintenance</h1>
+      <p>Reliable, owner-operated service for homeowners, HOAs, and commercial properties across Hutto, Round Rock, Pflugerville, and North Austin.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="service-detail-grid">
+        <div class="detail-card">
+          <h2>Recurring Lawn Maintenance</h2>
+          <p>Consistent biweekly or monthly schedules tailored to Central Texas Bermuda and St. Augustine grass.</p>
+          <ul>
+            <li>Precision mowing at seasonal turf height</li>
+            <li>Crisp steel-blade sidewalk and driveway edging</li>
+            <li>String trimming around fences, beds, and trees</li>
+            <li>Full hardscape blowout &amp; gate-closed photo confirmation</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h2>Tree &amp; Shrub Trimming</h2>
+          <p>Clean structural pruning to protect roofs, clear walkways, and keep ornamentals healthy.</p>
+          <ul>
+            <li>Ornamental tree limb lifting &amp; canopy shaping</li>
+            <li>Hedge and foundation shrub shearing</li>
+            <li>Clearance away from rooflines, siding, and fences</li>
+            <li>Complete brush haul-off available</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h2>Leaf Removal &amp; Seasonal Cleanups</h2>
+          <p>Full-property fall and winter leaf mulching, bagging, and overgrown bed restoration.</p>
+          <ul>
+            <li>Front and backyard leaf mulching or full haul-away</li>
+            <li>Plant bed clearing, weeding, and fresh mulch installation</li>
+            <li>Pre-spring turf blowout before warm-season green-up</li>
+            <li>Make-ready cleanups for listings and rental turnovers</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h2>Gutter Cleaning &amp; Preventative Turf Care</h2>
+          <p>Protect your roofline from overflow and keep your lawn thick and weed-free year-round.</p>
+          <ul>
+            <li>Hand-clearing leaves and debris from gutters and downspouts</li>
+            <li>Granular pre-emergent and seasonal fertilization</li>
+            <li>Targeted curative grub, chinch bug, and fungicide treatments</li>
+            <li>HOA &amp; commercial grounds maintenance contracts</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 0;">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Ready for a Fast, No-Hassle Quote?</h2>
+        <p>Text or request a free estimate online—most residential quotes are returned the same day.</p>
+        <a href="index.html#quote" class="btn btn-gold">Request Your Free Estimate</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-wrap">
+      <div><strong>S&amp;E Turf Pros, LLC</strong> • Hutto, TX • Licensed &amp; Insured</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="service-areas.html">Service Areas</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar">
+    <a href="index.html#quote" class="sticky-call">Text / Call</a>
+    <a href="index.html#quote" class="sticky-quote">Free Quote</a>
+  </div>
+</body>
+</html>
